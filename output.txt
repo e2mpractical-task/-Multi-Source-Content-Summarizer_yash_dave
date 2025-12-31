@@ -1,0 +1,37 @@
+Enter DOCX path or Video URL: https://www.youtube.com/watch?v=quVbERB8XFY
+
+--- EXTRACTED CONTENT (Preview) ---
+
+rabbit and Crow a one minute Story Once upon a time there was a rabbit he always tried to copy other animals one day he saw a crow the crow was sitting on a tree and doing nothing rabbit thought to do the same he said sat on the ground and doing nothing when a fox saw him Fox came near and ate him moral of the story is to sit and do nothing you need to be on top
+
+--- SUMMARY ---
+
+A rabbit, known for copying other animals, attempted to imitate a crow doing nothing by sitting idly on the ground. This made him an easy target for a fox, who promptly ate him. The story concludes that one needs to be 
+in a safe, elevated position to responsibly do nothing.
+(.venv) PS C:\Users\Test\Multi-Source Content Summarizer> 
+
+
+
+
+
+(.venv) PS C:\Users\Test\Multi-Source Content Summarizer> python main.py
+Enter DOCX path or Video URL: Untitled document (1).docx
+
+--- EXTRACTED CONTENT (Preview) ---
+
+Artificial Intelligence (AI) is the simulation of human intelligence in machines, enabling them to perform tasks that typically require human intelligence. Machine Learning (ML), a subset of AI, focuses on algorithms that learn from data, while Deep Learning uses neural networks modeled after the human brain to analyze complex information. With AI, machines can process vast amounts of data faster than humans, detect patterns, and make predictions with high accuracy.
+Natural Language Processing (NLP) allows machines to understand and generate human language, powering applications like voice assistants such as Siri, Alexa, and Google Assistant. AI also plays a critical role in computer vision, allowing machines to interpret images and videos for autonomous vehicles, surveillance systems, and medical diagnostics. Predictive analytics uses AI to forecast trends, optimize business decisions, and personalize customer experiences through recommendation systems on platforms like Netflix and Am
+
+... (969 more characters)
+
+--- GENERATING SUMMARY ---
+
+
+--- SUMMARY ---
+
+Artificial Intelligence (AI) simulates human intelligence in machines, allowing them to perform complex tasks by processing vast data, detecting patterns, and making accurate predictions. Key subsets like Machine Learning and Deep Learning power applications such as Natural Language Processing for voice assistants, computer vision for autonomous vehicles, and predictive analytics for personalized recommendations and optimized decision-making.
+AI is widely transforming numerous sectors, including healthcare, industry, cybersecurity, and scientific research, by enhancing efficiency, aiding diagnosis, and enabling creative content generation through various techniques. As AI continues its rapid advancement, critical fields like AI ethics and Explainable AI are addressing crucial concerns such as bias, fairness, transparency, and responsible deployment. This ensures the immense potential of AI is harnessed while carefully considering its profound societal and technological impacts.
+
+==================================================
+Summary generation completed successfully!
+(.venv) PS C:\Users\Test\Multi-Source Content Summarizer> 
